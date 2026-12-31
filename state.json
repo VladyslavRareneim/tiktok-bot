@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "initialized": true,
+  "seen_ids": [
+    "7724719050181315860",
+    "7724409528933960981",
+    "7724380480660884737",
+    "7724053531589725461",
+    "7723960432649669894",
+    "7722567536331509012",
+    "7720382581249740053",
+    "7719645006406929685",
+    "7719487726021594389",
+    "7718769075802983701",
+    "7718505110984248582",
+    "7715503382252768532",
+    "7715439356038630676",
+    "7715173015889202453",
+    "7715172793188388116"
+  ],
+  "high_watermark_id": "7724719050181315860",
+  "high_watermark_ts": 1798551308,
+  "consecutive_failures": 0,
+  "alert_active": false,
+  "last_alert_at": null,
+  "primary_down_since": null,
+  "degraded_notified": false,
+  "last_active_source": "yt-dlp",
+  "last_heartbeat_date": null,
+  "daily_stats": {
+    "fallback_switches": 0,
+    "source_failures": 0,
+    "failed_runs": 0
+  }
+}
