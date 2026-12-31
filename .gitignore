@@ -1,0 +1,19 @@
+# Локальні секрети (НІКОЛИ не додавати в git!)
+.env
+.env.*
+*.env
+
+# Python / віртуальне середовище
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Логи та тимчасові файли
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
